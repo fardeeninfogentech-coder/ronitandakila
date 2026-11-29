@@ -3,45 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 
 const images = [
-  "/assets/Ronit1.jpg",
-  "/assets/Ronit2.jpg",
-  "/assets/Ronit3.jpg",
-   "/assets/Ronit4.jpg",
-    "/assets/Ronit5.jpg",
-     "/assets/Ronit6.jpg",
-];
-
-const stories = [
-  {
-    title:"Where It All Began",
-    description:
-      "Destiny brought them together in college, and friendship blossomed before life took them on separate journeys.",
-  },
-  {
-    title:"A London Reunion",
-    description:
-      "Different paths, familiar faces, and a little help from common friends, London brought them together once again, and friendship picked up right where it left off.",
-  },
-  {
-    title:"The Second Time Around",
-    description:
-      "Four years later, fate brought them back into each other’s lives, and two best friends said YES to forever.",
-  },
-   {
-    title:"From Friends to Soulmates",
-    description:
-      "Somewhere between endless conversations and little moments, they fell beautifully in love and found their forever person.",
-  },
-   {
-    title:"Partners in Crime",
-    description:
-      "A lifetime of silly jokes, endless teasing and being each other’s favourite troublemakers, because the best kind of love is also the most fun!",
-  },
-   {
-    title:"Happily Ever After",
-    description:
-      "And so begins their forever, filled with love, laughter and endless adventures, with plenty of pizzas, pastas and date nights along the way!",
-  },
+   "/assets/couple_4.jpeg",
+  "/assets/couple_5.jpeg",
+   "/assets/couple.jpeg",
+  "/assets/couple_1.jpeg",
+  "/assets/couple_2.jpeg",
+  "/assets/couple_3.jpeg",
+ 
+ 
 ];
 
 const STICKY_TOP = 96;
@@ -141,48 +110,12 @@ export default function Couple() {
                   visibility: Math.abs(offset) > 3 ? "hidden" : "visible",
                 }}
               >
-                {/* <div className="flex h-150 w-full flex-col overflow-hidden rounded-[12px] border-6 border-[#e8c66c] bg-[#fffaf0]">
-                  <img
-                    src={src}
-                    alt={`Couple ${index + 1}`}
-                    draggable={false}
-                    className="h-3/5 md:h-full w-full rounded-t-[12px] object-cover shadow-xl"
-                  />
- <div className="flex flex-col items-center justify-center px-3 text-center py-2.5">
-                    <p className="text-[14px] leading-[1.5] italic text-[#535352] cormorant-garamond">
-                      {stories[index]?.title}
-                    </p>
-              
-                    <p className="text-[14px] leading-[1.5] italic text-[#535352] cormorant-garamond">
-                      {stories[index]?.description}
-                    </p>
-                  </div>
-                </div> */}
-                <div className="flex h-[520px] w-full flex-col overflow-hidden rounded-[12px] border-[6px] border-[#e8c66c] bg-[#fffaf0] md:h-[620px]">
-
-  {/* Image */}
-  <div className="h-[65%] w-full shrink-0 overflow-hidden">
-    <img
-      src={src}
-      alt={`Couple ${index + 1}`}
-      draggable={false}
-      className="h-full w-full object-cover"
-    />
-  </div>
-
-  {/* Title & Description */}
-  <div className="flex flex-1 flex-col items-center justify-center gap-2 px-4 py-3 text-center">
-
-    <h3 className="cormorant-garamond text-[20px] font-semibold leading-tight text-[#535352]">
-      {stories[index]?.title}
-    </h3>
-
-    <p className="cormorant-garamond text-[15px] italic leading-[1.5] text-[#535352]">
-      {stories[index]?.description}
-    </p>
-
-  </div>
-</div>
+                <img
+                  src={src}
+                  alt={`Couple ${index + 1}`}
+                  draggable={false}
+                  className="h-7/8 md:h-full w-full rounded-2xl object-cover shadow-xl border-10"
+                />
               </div>
             );
           })}

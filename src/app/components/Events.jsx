@@ -2,7 +2,7 @@
 
 export default function Events() {
   return (
-    <div className="flex scroll-mt-6 flex-col justify-center mt-75 lg:mt-75 items-center">
+    <div className="flex scroll-mt-6 flex-col justify-center mt-40 lg:mt-75 items-center">
       <p className="text-[12px] md:text-2xl text-[#C78617] cormorant-garamond uppercase tracking-[4px] font-semibold">
         The Celebrations Unfold
       </p>
