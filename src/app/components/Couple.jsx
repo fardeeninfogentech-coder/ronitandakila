@@ -3,12 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 
 const images = [
-  "/assets/hanshul1.jpg",
-  "/assets/hanshul2.jpg",
-  "/assets/hanshul3.jpg",
-   "/assets/hanshul4.jpg",
-    "/assets/hanshul5.jpg",
-     "/assets/hanshul6.jpg",
+  "/assets/Ronit1.jpg",
+  "/assets/Ronit2.jpg",
+  "/assets/Ronit3.jpg",
+   "/assets/Ronit4.jpg",
+    "/assets/Ronit5.jpg",
+     "/assets/Ronit6.jpg",
 ];
 
 const stories = [

@@ -2,7 +2,6 @@
 
 import { useEffect, useState, useRef } from "react";
 
-
 import Hero from "./components/Hero";
 import ScratchText from "./components/ScratchText";
 import MarriageCountdown from "./components/MarriageCountdown";
@@ -12,6 +11,21 @@ import Venue from "./components/Venue";
 import RoseHeroTemp from "./components/RoseHeroTemp";
 import IntroVideo from "./components/IntroVideo";
 export default function Home() {
+  const [showScroll, setShowScroll] = useState(true);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowScroll(window.scrollY < 20);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    handleScroll();
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   const audioRef = useRef(null);
   const [started, setStarted] = useState(false);
@@ -56,22 +70,62 @@ export default function Home() {
       window.removeEventListener("touchstart", handler);
     };
   }, [started]);
-  
+
   return (
     <>
-     
       <div className="bg-[#fcecc5] px-5 pb-10">
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            started ? toggleMusic() : startMusic();
+          }}
+          className="fixed bottom-4 right-4 z-50 bg-[#C78617] text-white px-3 py-1.5 rounded-xl text-xl"
+        >
+          {playing ? "⏸" : "▶"}
+        </button>
+        <IntroVideo />
+        <audio
+          ref={audioRef}
+          src="/assets/song.mp3"
+          loop
+          preload="auto"
+          playsInline
+        />
+
+        <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center">
           <button
-        onClick={(e) => {
-          e.stopPropagation();
-          started ? toggleMusic() : startMusic();
-        }}
-        className="fixed bottom-4 right-4 z-50 bg-[#C78617] text-white px-3 py-1.5 rounded-xl text-xl"
-      >
-        {playing ? "⏸" : "▶"}
-      </button>
- <IntroVideo />
-      <audio ref={audioRef} src="/assets/song.mp3" loop preload="auto" playsInline />
+            type="button"
+            onClick={() => {
+              window.scrollBy({
+                top: window.innerHeight * 0.7,
+                behavior: "smooth",
+              });
+            }}
+            className="flex flex-col items-center gap-2 text-[#fff]"
+            aria-label="Scroll down to explore"
+          >
+            <span className="flex h-16 w-6 items-center justify-center rounded-full border-2 border-[#C78617] bg-[#C78617] cursor-pointer">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="m7 10 5 5 5-5" />
+                <path d="m7 5 5 5 5-5" />
+              </svg>
+            </span>
+
+            <span className="animate-pulse text-[12px] tracking-[2px] poppins-bold  font-bold text-[#C78617]">
+              SCROLL <br /> DOWN
+            </span>
+          </button>
+        </div>
+
         <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
           <RoseHeroTemp />
         </div>

@@ -6,7 +6,7 @@ export default function Hero() {
           The Wedding of
         </p>
         <h2 className="text-[#C78617] cormorant-upright-regular text-center md:text-4xl text-[38px] lg:text-[60px] leading-tight mt-8">
-          Hanshul
+          Ronit
         </h2>
 
         <h2 className="text-[#C78617] cormorant-upright-regular text-center text-[38px] sm:text-7xl lg:text-[60px] leading-tight">
@@ -14,7 +14,7 @@ export default function Hero() {
             &
           </span>
           <br />
-          Pritish
+          Akila
         </h2>
       </div>
 
@@ -35,7 +35,7 @@ export default function Hero() {
         <p className="cormorant-garamond text-[14px] italic leading-[1.75] text-[#5c5959]">
           With the blessings of
           <br />
-          <b>Shri S.C. Bajaj & Late Kanta Devi</b>
+          <b>GS/O Smt. Krishna Devi & Late Shri Vijendra Kumar Singla</b>
           <br />
           request the pleasure of your gracious presence at the wedding of their
           beloved Grand Daughter,
@@ -45,9 +45,10 @@ export default function Hero() {
         {/* Couple names */}
         <div className="mt-7 w-full">
           <h1 className=" text-[43px] italic text-[#d99019] sm:text-[48px] cormorant-upright-regular">
-            Hanshul
-            <p className="cormorant-garamond text-[14px] italic leading-1 text-[#d99019]">
-              (Meenakshi Bajaj & Kuldeep Bajaj)
+            Ronit
+            <p className="cormorant-garamond text-[14px] italic text-[#d99019]">
+              son of <br/>
+              Smt. Nidhi & Shri Naveen Kumar Singla
             </p>
           </h1>
 
@@ -56,10 +57,11 @@ export default function Hero() {
           </p>
 
           <h2 className="text-[48px] italic leading-[1.1] text-[#d99019] sm:text-[54px] cormorant-upright-regular">
-            Pritish
+            Akila
           </h2>
           <p className="cormorant-garamond text-[14px] italic mt-.5 text-[#d99019]">
-              (Shruti Jain & Deepak Jain)
+              Daughter of <br/>
+              Smt. Sujatha & Dr. Murali Hunumantha Rao
             </p>
         </div>
 

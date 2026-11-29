@@ -314,7 +314,7 @@ export default function ScratchText({ onReveal }) {
         </p>
 
         <p className="cormorant-garamond text-[11px] tracking-[2px] text-[#C78617] md:text-xl md:tracking-[4px] mt-3">
-          — Hanshul weds Pritish —
+          — Ronit weds Akila —
         </p>
       </div>
 

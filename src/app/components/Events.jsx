@@ -42,53 +42,49 @@ export default function Events() {
         </div>
       </div> */}
 
-      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-10 py-3 md:px-25 md:mt-20 mt-8">
-        <div className="absolute inset-0 bg-[url('/assets/event3.webp')] bg-cover bg-center bg-no-repeat"></div>
+      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-27 py-3 md:px-25 md:mt-20 mt-8">
+        <div className="absolute inset-0 bg-[url('/assets/haldi.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col md:mt-10 mt-6">
           <h2 className="text-white cormorant-garamond text-[26px] md:text-3xl lg:text-[36px] font-semibold md:px-0 px-6">
-           Haldi & Mehandi Carnival
+           Haldi
           </h2>
-          <p className="text-white cormorant-upright-regular text-[16px] md:text-base">
-            (Bubbles, Beats & Poolside Bliss)
-          </p>
+      
           <p className="text-white cormorant-garamond text-[16px] md:text-base">
            
-            1:00 pm onwards
+            11:00 am onwards
           </p>
           
           <p className="text-white cormorant-garamond text-[16px] md:text-base">
            
              11th December 2026
           </p>
-
-          {/* <p className="text-white cormorant-garamond text-sm md:text-base mt-2">
-            <span className="text-[15px] md:text-base lg:text-xl font-cormorant-garamond font-semibold">
-              Pool Side, Noura Resorts
-            </span>
-          </p> */}
+ <p className="text-white cormorant-upright-regular text-[16px] md:text-base uppercase">
+            Attire: <br/> Hues of Sunset
+          </p>
+         
         </div>
       </div>
 
 
- <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-14 py-3 md:px-25 md:mt-20 mt-8">
+ <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-24 py-3 md:px-25 md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/sufiyana.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col md:mt-10 mt-4">
          
           <h2 className="text-white cormorant-garamond text-[27px] md:text-2xl lg:text-[22px] font-semibold md:px-0 px-6  mt-1">
-            Sufiana Shaam
+            Sangeet
           </h2>
-            <p className="text-white cormorant-upright-regular text-[16px] md:text-base">
-            (An evening of sufi soul and royal charm)
-          </p>
+           
           <p className="text-white cormorant-garamond text-[16px] md:text-base">
            
-            7:30 pm onwards  <br /> 11th December 2026
+            6:00 pm onwards  <br /> 11th December 2026
           </p>
-
+ <p className="text-white cormorant-upright-regular text-[16px] md:text-base uppercase">
+            Attire: <br/> Glitz and Glamour
+          </p>
           {/* <p className="text-white cormorant-garamond text-sm md:text-base mt-2">
             <span className="text-[15px] md:text-base lg:text-xl font-cormorant-garamond font-semibold">
               Pool Side, Noura Resorts
@@ -101,33 +97,53 @@ export default function Events() {
 
 
 
+ <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-27 py-3 md:px-25 md:mt-20 mt-8">
+        <div className="absolute inset-0 bg-[url('/assets/bhaat.webp')] bg-cover bg-center bg-no-repeat"></div>
+
+        {/* Content */}
+        <div className="relative z-10 flex flex-col md:mt-10 mt-4">
+         
+          <h2 className="text-white cormorant-garamond text-[27px] md:text-2xl lg:text-[22px] font-semibold md:px-0 px-6  mt-1">
+            Bhaat
+          </h2>
+           
+          <p className="text-white cormorant-garamond text-[16px] md:text-base">
+           
+            10:00 am onwards  <br /> 12th December 2026
+          </p>
+ <p className="text-white cormorant-upright-regular text-[16px] md:text-base uppercase">
+            Attire: <br/> Festive Hues
+          </p>
+         
+        </div>
+      </div>
 
 
 
-      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-10 py-3 md:px-25 md:mt-20 mt-8">
+
+
+
+
+
+      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[600px] px-20 py-3 md:px-25 md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/event2.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
         <div className="relative z-10 flex flex-col md:mt-10 mt-2">
           <h2 className="text-white cormorant-garamond text-[27px] md:text-3xl lg:text-[40px] font-semibold md:px-0 px-6">
-            The Royal Wedding
+          Wedding
           </h2>
-          <p className="text-white cormorant-upright-regular text-[16px] md:text-base">
-            (A celebration in Royal hues)
-          </p>
-          {/* <h2 className="text-white cormorant-garamond text-[16px] md:text-2xl lg:text-[22px] font-semibold md:px-0 px-6">
-            Forever
-          </h2> */}
           <p className="text-white cormorant-garamond text-[16px] md:text-base mt-2">
-            12th December 2026 <br />
-            4:00 pm onwards
+            Baarat Reception - 7:00 pm onwards <br />
+            Pheras - 2:00 am onwards <br />
+          </p>
+        
+          <p className="text-white cormorant-garamond text-[16px] md:text-base mt-2">
+            12th December 2026 
+           
           </p>
 
-          {/* <p className="text-white cormorant-garamond text-sm md:text-base mt-2">
-            <span className="text-[15px] md:text-base lg:text-xl font-cormorant-garamond font-semibold">
-              Noura Resorts
-            </span>
-          </p> */}
+         
         </div>
       </div>
     </div>

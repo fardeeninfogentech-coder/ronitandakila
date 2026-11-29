@@ -1,10 +1,11 @@
 "use client";
 
 export default function Venue() {
-  const mapUrl = "https://maps.app.goo.gl/pzbb54sErbLLgfc27";
+  const mapUrl = "https://maps.app.goo.gl/bcM8f3AfSzL1Wgnr6";
 
   const embedUrl =
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4379.704221517255!2d75.65263917609285!3d26.85970776236552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396c4bb29828c253%3A0x4257d705247c4bd0!2sThe%20Palace%20By%20Park%20Jewels%20Hotels%20And%20Resorts!5e1!3m2!1sen!2sin!4v1794564656723!5m2!1sen!2sin"
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3469.210995751866!2d74.31910267557332!3d29.597552039606104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3916f3506ffa992f%3A0x729b198602b9ae06!2sGM%20RESORTS!5e0!3m2!1sen!2sin!4v1795957216508!5m2!1sen!2sin" ; 
+  
   return (
     <div className="mt-30">
       <p className="text-[12px] md:text-2xl text-[#C78617] cormorant-garamond uppercase tracking-[4px] font-semibold text-center">
@@ -63,7 +64,7 @@ export default function Venue() {
             className="text-[39px] leading-tight text-[#f5d580] sm:text-[42px]"
             style={{ fontFamily: "'Pinyon Script', cursive" }}
           >
-            Hanshul <br/>
+            Ronit <br/>
  <span className="text-[29px]">&</span>
           </h1>
 
@@ -71,7 +72,7 @@ export default function Venue() {
             className="mt-1 text-[43px] leading-tight text-[#f5d580] sm:text-[46px]"
             style={{ fontFamily: "'Pinyon Script', cursive" }}
           >
-            Pritish 
+            Akila 
           </h2>
         </div>
 <div className="my-3 flex w-full items-center justify-center gap-3">
@@ -87,19 +88,46 @@ export default function Venue() {
 
         {/* Credits */}
         {/* <div className="relative z-10 mt-6 cormorant-garamond text-[9px] font-semibold uppercase leading-[1.8] tracking-[3px] text-[#e1d9b7]">
-          <p>Made with love for Hanshul  &</p>
-          <p>Pritish</p>
+          <p>Made with love for Ronit  &</p>
+          <p>Akila</p>
         </div> */}
 
         <p
-          className="mt-1 text-[16px] italic text-[#f3d17c] cormorant-garamond"
+          className="mt-1 text-[25px] italic text-[#f3d17c] cormorant-garamond"
         
         >
-          With Love, Bleassings & Warm Regards From,
+          Warm Regards
         </p>
-<p className="mt-2 text-[13px] md:text-[16px] italic cormorant-garamond leading-[1.8] text-[#fff5d9]">
- Bajaj Family
+<p className="mt-2 text-[15px] md:text-[16px] italic cormorant-garamond leading-[1.8] text-[#fff5d9]">
+ Subhash Chander Singla <br/>
+Naveen Singla<br/>
+Ajay Singla<br/>
+Amit Singla<br/>
+Rakesh Singla<br/>
+Dheeraj Singla<br/>
+Abhijay, Arnav, Viransh & Jaivardhan
         </p>
+<p className="mt-2 text-[15px] md:text-[16px] italic cormorant-garamond leading-[1.8] text-[#f3d17c]">
+With Special Thanks
+</p>
+
+<p className="mt-2 text-[15px] md:text-[16px] italic cormorant-garamond leading-[1.8] text-[#fff5d9]">
+
+  Jitesh Goyal<br/>
+Munish Goyal
+</p>
+
+
+<p
+          className="mt-1 text-[25px] italic text-[#f3d17c] cormorant-garamond"
+        
+        >Firms</p>
+  <p className="mt-2 text-[15px] md:text-[16px] italic cormorant-garamond leading-[1.8] text-[#fff5d9]">
+    Khushi Ram Chanan Ram<br/>
+K.C. Singla Industries<br/>
+Ardhan Plywood Industries<br/>
+Artino Quartz Pvt Ltd
+    </p>      
 
 <div className="my-3 flex w-full items-center justify-center gap-3">
            <span className="text-[15px] text-[#f8df96]">✦</span>
@@ -109,13 +137,6 @@ export default function Venue() {
         </div>
 
 
-
-        {/* <a
-          href="tel:+919549430748"
-          className="relative z-10 mt-3 font-serif text-[12px] tracking-[2px] text-[#f4e8c7] transition-opacity hover:opacity-75"
-        >
-          +91 95494 30748
-        </a> */}
       </div>
 
 
@@ -143,7 +164,7 @@ export default function Venue() {
           </h2>
 
           <p className="cormorant-garamond mt-4 text-[14px] italic leading-[1.6] text-[#88796b]">
-            The Palace By Park Jewels <br /> Ajmer-Jaipur Expy, Narsinghpura, Jaipur, Narsinghpura, Rajasthan 302026
+            GM RESORTS<br /> Satipura bypass, Hanumangarh, <br/>Rajasthan 335513
           </p>
 
           {/* Open in Maps Button */}
