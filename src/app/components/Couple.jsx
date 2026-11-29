@@ -3,14 +3,17 @@
 import { useEffect, useRef, useState } from "react";
 
 const images = [
-   "/assets/couple_4.jpeg",
+  "/assets/couple_4.jpeg",
   "/assets/couple_5.jpeg",
-   "/assets/couple.jpeg",
+  "/assets/couple.jpeg",
   "/assets/couple_1.jpeg",
   "/assets/couple_2.jpeg",
   "/assets/couple_3.jpeg",
- 
- 
+  "/assets/couple_6.jpg",
+  "/assets/couple_7.jpg",
+  "/assets/couple_8.jpeg",
+  "/assets/couple_9.jpeg",
+  "/assets/couple_10.jpg",
 ];
 
 const STICKY_TOP = 96;
