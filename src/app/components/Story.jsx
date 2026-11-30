@@ -6,7 +6,7 @@ export default function Story() {
   
 
   return (
-    <div className="text-center mt-32">
+    <div className="text-center mt-24">
       <p className="text-[12px] md:text-2xl text-[#C78617] cormorant-garamond uppercase tracking-[4px] font-semibold">
         A Glimpse of Our Journey
       </p>
