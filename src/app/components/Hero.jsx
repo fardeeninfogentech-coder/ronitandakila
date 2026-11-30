@@ -2,7 +2,14 @@ export default function Hero() {
   return (
     <>
       <div className="pt-22 text-center ">
-        <p className="text-[12px] md:text-2xl text-[#C78617] cormorant-garamond uppercase tracking-[4px] font-semibold">
+        <div className="flex justify-center items-center">
+          <img src="/assets/ganesha.png" className="w-20"/>
+        </div>
+        <p className="text-[14px] md:text-2xl text-[#C78617] font-semibold mt-5">
+         वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।  <br/>
+निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥
+        </p>
+        <p className="text-[12px] md:text-2xl text-[#C78617] cormorant-garamond uppercase tracking-[4px] font-semibold pt-16">
           The Wedding of
         </p>
         <h2 className="text-[#C78617] cormorant-upright-regular text-center md:text-4xl text-[38px] lg:text-[60px] leading-tight mt-8">
@@ -18,7 +25,7 @@ export default function Hero() {
         </h2>
       </div>
 
-      <div className="relative mx-auto flex min-h-[650px]  flex-col items-center overflow-hidden rounded-[32px] border border-[#efd9a9] bg-[#FEF8ED] px-6 py-7 text-center shadow-[0_15px_35px_rgba(174,123,42,0.08)] sm:min-h-[680px] sm:max-w-[400px] sm:px-8 mt-30">
+      <div className="relative mx-auto flex min-h-[650px]  flex-col items-center overflow-hidden rounded-[32px] border border-[#efd9a9] bg-[#FEF8ED] px-6 py-7 text-center shadow-[0_15px_35px_rgba(174,123,42,0.08)] sm:min-h-[680px] sm:max-w-[400px] sm:px-8 mt-20">
         {/* Heading */}
         <p className=" text-[12px] uppercase tracking-[4px] text-[#bd8737] cormorant-garamond font-semibold">
           The Invitation
