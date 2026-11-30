@@ -42,7 +42,7 @@ export default function Events() {
         </div>
       </div> */}
 
-      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[570px] md:min-h-[500px] w-full py-3 md:mt-20 mt-8">
+      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[500px] w-full py-3 md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/haldi.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
