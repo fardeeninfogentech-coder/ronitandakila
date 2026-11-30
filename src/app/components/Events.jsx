@@ -42,7 +42,7 @@ export default function Events() {
         </div>
       </div> */}
 
-      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[500px] px-27 py-3 md:px-25 md:mt-20 mt-8">
+      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[570px] md:min-h-[500px] w-full py-3 md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/haldi.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
@@ -68,7 +68,7 @@ export default function Events() {
       </div>
 
 
- <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[530px] px-24 py-3 md:px-25 md:mt-20 mt-8">
+ <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[530px] md:min-h-[530px] w-full py-3  md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/sufiyana.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
@@ -97,7 +97,7 @@ export default function Events() {
 
 
 
- <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[510px] px-27 py-3 md:px-25 md:mt-20 mt-8">
+ <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[510px] w-full py-3 md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/bhaat.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
@@ -125,11 +125,11 @@ export default function Events() {
 
 
 
-      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[520px] md:min-h-[640px] px-20 py-3 md:px-25 md:mt-20 mt-8">
+      <div className="relative flex flex-col text-center overflow-hidden rounded-2xl min-h-[530px] md:min-h-[640px] w-full py-3  md:mt-20 mt-8">
         <div className="absolute inset-0 bg-[url('/assets/event2.webp')] bg-cover bg-center bg-no-repeat"></div>
 
         {/* Content */}
-        <div className="relative z-10 flex flex-col md:mt-25 mt-13">
+        <div className="relative z-10 flex flex-col md:mt-25 mt-15">
           <h2 className="text-white cormorant-garamond text-[27px] md:text-3xl lg:text-[40px] font-semibold md:px-0 px-6">
           Wedding
           </h2>
