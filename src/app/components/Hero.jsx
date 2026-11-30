@@ -45,7 +45,7 @@ export default function Hero() {
           <b>GS/O Smt. Krishna Devi & Late Shri Vijendra Kumar Singla</b>
           <br />
           request the pleasure of your gracious presence at the wedding of their
-          beloved Grand Daughter,
+          beloved Grand Son,
           <br />
         </p>
 

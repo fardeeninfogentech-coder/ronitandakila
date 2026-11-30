@@ -18,6 +18,7 @@ const images = [
     "/assets/couple_12.webp",
      "/assets/couple_13.webp",
      "/assets/couple_14.jpg",
+     "/assets/couple_15.jpg",
 ];
 
 const STICKY_TOP = 96;
