@@ -47,20 +47,20 @@ export default function Events() {
 
         {/* Content */}
         <div className="relative z-10 flex flex-col md:mt-15 mt-16">
-          <h2 className="text-white cormorant-garamond text-[26px] md:text-3xl lg:text-[36px] font-semibold md:px-0 px-6">
+          <h2 className="text-[#93040B] cormorant-garamond text-[26px] md:text-3xl lg:text-[36px] font-semibold md:px-0 px-6">
            Haldi
           </h2>
       
-          <p className="text-white cormorant-garamond text-[16px] md:text-base">
+          <p className="text-[#93040B] cormorant-garamond text-[16px] md:text-base">
            
             11:00 am onwards
           </p>
           
-          <p className="text-white cormorant-garamond text-[16px] md:text-base">
+          <p className="text-[#93040B] cormorant-garamond text-[16px] md:text-base">
            
              11th December 2026
           </p>
- <p className="text-white cormorant-upright-regular text-[16px] md:text-base uppercase">
+ <p className="text-[#93040B] cormorant-garamond text-[16px] md:text-base uppercase">
             Attire: <br/> Hues of Sunset
           </p>
          
@@ -103,15 +103,15 @@ export default function Events() {
         {/* Content */}
         <div className="relative z-10 flex flex-col md:mt-14 mt-13">
          
-          <h2 className="text-white cormorant-garamond text-[27px] md:text-2xl lg:text-[22px] font-semibold md:px-0 px-6  mt-1">
+          <h2 className="text-[#93040B] cormorant-garamond text-[27px] md:text-2xl lg:text-[22px] font-semibold md:px-0 px-6  mt-1">
             Bhaat
           </h2>
            
-          <p className="text-white cormorant-garamond text-[16px] md:text-base">
+          <p className="text-[#93040B]  cormorant-garamond text-[16px] md:text-base">
            
             10:00 am onwards  <br /> 12th December 2026
           </p>
- <p className="text-white cormorant-upright-regular text-[16px] md:text-base uppercase">
+ <p className="text-[#93040B] cormorant-garamond text-[16px] md:text-base uppercase">
             Attire: <br/> Festive Hues
           </p>
          
