@@ -1,5 +1,5 @@
 "use client";
-
+import { Phone } from "lucide-react";
 export default function Venue() {
   const mapUrl = "https://maps.app.goo.gl/bcM8f3AfSzL1Wgnr6";
 
@@ -119,7 +119,16 @@ export default function Venue() {
           <p>Made with love for Ronit  &</p>
           <p>Akila</p>
         </div> */}
-
+<div className="flex flex-col items-center gap-1 mt-1">
+  <p className="flex items-center gap-2 text-[20px] italic text-[#f3d17c] cormorant-garamond">
+    <Phone size={16} />
+    9784842021
+  </p>
+  <p className="flex items-center gap-2 text-[20px] italic text-[#f3d17c] cormorant-garamond">
+    <Phone size={16} />
+    9414481120
+  </p>
+</div>
           <p className="mt-1 text-[25px] italic text-[#f3d17c] cormorant-garamond">
             Warm Regards
           </p>

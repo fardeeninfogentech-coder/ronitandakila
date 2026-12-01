@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 
 const images = [
+ 
   "/assets/couple_4.jpeg",
+    "/assets/father_img.jpg",
   "/assets/couple_5.jpeg",
   "/assets/couple.jpeg",
   "/assets/couple_1.jpeg",
